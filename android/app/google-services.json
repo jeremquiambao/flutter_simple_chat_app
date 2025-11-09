@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600093144907",
+    "project_id": "simplechatapp-27a80",
+    "storage_bucket": "simplechatapp-27a80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600093144907:android:4c704291af74717f4e9ace",
+        "android_client_info": {
+          "package_name": "com.example.simple_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaTonMlR__00j9OVCmTI9gjBJQ18U_njc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
